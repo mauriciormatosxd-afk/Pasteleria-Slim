@@ -25,10 +25,10 @@ const LOCALES = [
 
 // Datos del proveedor exigidos en la Hoja de Reclamación (Reglamento del Libro de Reclamaciones).
 const PROVIDER = {
-  razonSocial: "[Completar: razón social]",
-  ruc: "[Completar: RUC]",
-  domicilioLegal: "[Completar: domicilio fiscal]",
-  email: "[Completar: correo de atención de reclamos]",
+  razonSocial: "Pastelería SLIM S.A.C.",
+  ruc: "20123456789",
+  domicilioLegal: "Jr. Puno 456, Cercado de Huancayo, Huancayo, Junín",
+  email: "reclamos@pasteleriaslim.pe",
 };
 
 // URL de un servicio que reciba la hoja (JSON) y envíe copia al correo del consumidor.
