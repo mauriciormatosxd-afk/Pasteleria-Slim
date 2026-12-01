@@ -1,0 +1,14 @@
+{
+  "name": "pasteleria-slim-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pruebas automáticas independientes para Pastelería SLIM (no modifican el proyecto).",
+  "scripts": {
+    "test": "node run-tests.js",
+    "test:verbose": "node run-tests.js --reporters=default --verbose"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "jsdom": "^24.1.0"
+  }
+}
