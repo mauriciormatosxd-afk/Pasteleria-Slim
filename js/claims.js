@@ -70,7 +70,7 @@ function initClaims() {
           <p class="muted">Fecha: ${formatDate(new Date(claim.createdAt))}</p>
         </header>
         <h3>1. Proveedor</h3>
-        <dl>${row("Razón social", PROVIDER.razonSocial)}${row("RUC", PROVIDER.ruc)}${row("Establecimiento", `${local.name} — ${local.address}`)}</dl>
+        <dl>${row("Razón social", PROVIDER.razonSocial)}${row("RUC", PROVIDER.ruc)}${row("Domicilio fiscal", PROVIDER.domicilioLegal)}${row("Correo de atención", PROVIDER.email)}${row("Establecimiento", `${local.name} — ${local.address}`)}</dl>
         <h3>2. Consumidor</h3>
         <dl>${row("Nombre", `${claim.nombres} ${claim.apellidos}`)}${row(claim.tipoDoc, claim.numeroDoc)}${row("Domicilio", `${claim.domicilio}, ${claim.distrito}`)}${row("Teléfono", claim.telefono)}${row("Correo", claim.email)}${claim.menor ? row("Padre, madre o representante", `${claim.repNombre} (${claim.repDoc})`) : ""}</dl>
         <h3>3. Bien contratado</h3>
